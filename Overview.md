@@ -32,13 +32,13 @@ The Form Library is built around three main concepts:
 ## Installation
 
 ```bash
-npm install form-library
+npm install formlink
 ```
 
 ## Basic Usage
 
 ```typescript
-import { Form } from 'form-library';
+import { Form } from 'formlink';
 
 // Define your form structure
 interface UserForm {
